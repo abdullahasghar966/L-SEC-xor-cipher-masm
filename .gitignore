@@ -1,0 +1,29 @@
+# Visual Studio user state
+.vs/
+*.user
+*.suo
+
+# Build intermediate and debug outputs
+obj/
+bin/Debug/
+bin/CmdLine/
+
+# Symbols and other build junk anywhere
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+
+# OS-generated
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Node deps that snuck in next to the report builder
+node_modules/
+
+# Local temp / cache
+*.swp
+*.tmp
